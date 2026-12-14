@@ -523,5 +523,25 @@
     "title": "Unique 3-Digit Even Numbers",
     "time": "2026-09-23 18:05",
     "link": "https://leetcode.com/problems/unique-3-digit-even-numbers"
+  },
+  {
+    "title": "N-th Tribonacci Number",
+    "time": "2026-12-14 07:01",
+    "link": "https://leetcode.com/problems/n-th-tribonacci-number"
+  },
+  {
+    "title": "N-th Tribonacci Number",
+    "time": "2026-12-14 06:59",
+    "link": "https://leetcode.com/problems/n-th-tribonacci-number"
+  },
+  {
+    "title": "Smallest Number in Infinite Set",
+    "time": "2026-12-14 06:44",
+    "link": "https://leetcode.com/problems/smallest-number-in-infinite-set"
+  },
+  {
+    "title": "Removing Stars From a String",
+    "time": "2026-12-14 06:07",
+    "link": "https://leetcode.com/problems/removing-stars-from-a-string"
   }
 ]

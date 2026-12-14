@@ -307,3 +307,7 @@ If you found this useful:
 2026-09-21 13:20 - [Find X Value of Array I](https://leetcode.com/problems/find-x-value-of-array-i)
 2026-09-22 14:55 - [Rectangle Overlap](https://leetcode.com/problems/rectangle-overlap)
 2026-09-23 18:05 - [Unique 3-Digit Even Numbers](https://leetcode.com/problems/unique-3-digit-even-numbers)
+2026-12-14 07:01 - [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number)
+2026-12-14 06:59 - [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number)
+2026-12-14 06:44 - [Smallest Number in Infinite Set](https://leetcode.com/problems/smallest-number-in-infinite-set)
+2026-12-14 06:07 - [Removing Stars From a String](https://leetcode.com/problems/removing-stars-from-a-string)
