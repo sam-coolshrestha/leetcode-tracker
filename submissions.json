@@ -543,5 +543,10 @@
     "title": "Removing Stars From a String",
     "time": "2026-12-14 06:07",
     "link": "https://leetcode.com/problems/removing-stars-from-a-string"
+  },
+  {
+    "title": "Guess Number Higher or Lower",
+    "time": "2026-12-15 11:34",
+    "link": "https://leetcode.com/problems/guess-number-higher-or-lower"
   }
 ]
