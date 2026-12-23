@@ -327,3 +327,5 @@ If you found this useful:
 2026-12-21 11:52 - [Replace Employee ID With The Unique Identifier](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier)
 2026-12-21 11:48 - [Big Countries](https://leetcode.com/problems/big-countries)
 2026-12-21 11:45 - [Find Customer Referee](https://leetcode.com/problems/find-customer-referee)
+2026-12-23 12:48 - [Is Subsequence](https://leetcode.com/problems/is-subsequence)
+2026-12-23 12:39 - [Move Zeroes](https://leetcode.com/problems/move-zeroes)
